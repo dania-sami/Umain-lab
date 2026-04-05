@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umain AI Solution Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page-shell"></div>
+  <main class="app">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Shape • Ship • Scale</span>
+        <h1>AI Solution Studio</h1>
+        <p>
+          A decision-focused product experience for evaluating whether AI is the right solution,
+          mapping model limitations, and proposing a delivery-ready architecture.
+        </p>
+      </div>
+      <div class="hero-panel glass">
+        <div class="metric">
+          <span>Decision confidence</span>
+          <strong id="confidenceMetric">--%</strong>
+        </div>
+        <div class="metric">
+          <span>Recommended approach</span>
+          <strong id="approachMetric">Not analyzed</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <form id="analysisForm" class="glass form-card">
+        <div class="section-header">
+          <h2>Client brief</h2>
+          <p>Frame a real-world challenge and let the agent panel assess fit, risk, and delivery.</p>
+        </div>
+
+        <label>
+          <span>Client name</span>
+          <input name="client_name" placeholder="Nordic Retail Group" required />
+        </label>
+
+        <label>
+          <span>Industry</span>
+          <input name="industry" placeholder="Retail" required />
+        </label>
+
+        <label>
+          <span>Business challenge</span>
+          <textarea name="challenge" rows="5" placeholder="Support teams spend too much time answering repetitive product and policy questions across email and chat." required></textarea>
+        </label>
+
+        <label>
+          <span>Available data sources</span>
+          <textarea name="data_sources" rows="4" placeholder="Zendesk tickets, policy PDFs, product catalog, CRM notes"></textarea>
+        </label>
+
+        <label>
+          <span>Success metric</span>
+          <input name="success_metric" placeholder="Reduce manual handling time by 30 percent" />
+        </label>
+
+        <label>
+          <span>Risk tolerance</span>
+          <select name="risk_tolerance">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+
+        <div class="actions">
+          <button type="submit">Run analysis</button>
+          <button type="button" class="ghost" id="sampleBtn">Load sample</button>
+        </div>
+      </form>
+
+      <section class="results-column">
+        <div class="glass summary-card" id="summaryCard">
+          <div class="section-header">
+            <h2>Executive summary</h2>
+            <p>Clear recommendation for whether and how AI should be used.</p>
+          </div>
+          <div id="summaryContent" class="placeholder">
+            Submit a client brief to generate a multi-agent recommendation.
+          </div>
+        </div>
+
+        <div class="agent-grid" id="agentGrid"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>

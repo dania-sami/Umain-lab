@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Retail support copilot",
+    "industry": "Retail",
+    "category": "support",
+    "impact": "Reduced manual triage and improved support consistency"
+  },
+  {
+    "title": "Insurance document assistant",
+    "industry": "Insurance",
+    "category": "document",
+    "impact": "Accelerated review of policy documents with grounded responses"
+  },
+  {
+    "title": "Operations forecasting workflow",
+    "industry": "Logistics",
+    "category": "forecast",
+    "impact": "Improved planning by combining predictive scoring with human review"
+  }
+]
